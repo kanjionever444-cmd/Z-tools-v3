@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Z-TOOLS · Portal V3</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: linear-gradient(135deg, #0a0f1e, #0a1a2a);
+            font-family: 'Segoe UI', 'Poppins', sans-serif;
+            color: #fff;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .logo {
+            font-size: 48px;
+            font-weight: bold;
+            color: #00ff88;
+            text-shadow: 0 0 10px #00ff88;
+            margin-bottom: 10px;
+        }
+        h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        .sub {
+            color: #aaa;
+        }
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .tool-card {
+            background: rgba(26, 26, 46, 0.95);
+            border-radius: 24px;
+            padding: 24px 20px;
+            text-align: center;
+            border: 1px solid #2c3e3e;
+            transition: 0.2s;
+            cursor: pointer;
+            text-decoration: none;
+            display: block;
+            color: white;
+        }
+        .tool-card:hover {
+            border-color: #00ff88;
+            transform: translateY(-5px);
+            box-shadow: 0 0 20px rgba(0,255,136,0.2);
+        }
+        .tool-icon {
+            font-size: 48px;
+            margin-bottom: 12px;
+        }
+        .tool-name {
+            font-size: 18px;
+            font-weight: bold;
+            color: #00ff88;
+            margin-bottom: 8px;
+        }
+        .tool-desc {
+            font-size: 11px;
+            color: #aaa;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #666;
+            font-size: 11px;
+            border-top: 1px solid #2c3e3e;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <div class="logo">🔧 Z-TOOLS</div>
+        <h1>Koleksi Tools V3</h1>
+        <div class="sub">14 tools siap pakai — semua gratis</div>
+    </div>
+
+    <div class="tools-grid">
+        <!-- 1 -->
+        <a href="https://z-vault-vidio.netlify.app/" class="tool-card" target="_blank">
+            <div class="tool-icon">🎬</div>
+            <div class="tool-name">Z-Vault Video</div>
+            <div class="tool-desc">Simpan & koleksi video favorit</div>
+        </a>
+        <!-- 2 -->
+        <a href="https://z-password-penyimpan.netlify.app/" class="tool-card" target="_blank">
+            <div class="tool-icon">🔐</div>
+            <div class="tool-name">Z-Password</div>
+            <div class="tool-desc">Manajer password aman</div>
+        </a>
+        <!-- 3 -->
+        <a href="https://z-lukis.netlify.app/" class="tool-card" target="_blank">
+            <div class="tool-icon">🎨</div>
+            <div class="tool-name">Z-Lukis</div>
+            <div class="tool-desc">Whiteboard untuk menggambar</div>
+        </a>
+        <!-- 4 -->
+        <a href="https://z-keuangan.netlify.app/" class="tool-card" target="_blank">
+            <div class="tool-icon">💰</div>
+            <div class="tool-name">Z-Keuangan</div>
+            <div class="tool-desc">Catatan pemasukan & pengeluaran</div>
+        </a>
+        <!-- 5 -->
+        <a href="https://z-game-simpel.netlify.app/" class="tool-card" target="_blank">
+            <div class="tool-icon">🎮</div>
+            <div class="tool-name">Z-Game Simpel</div>
+            <div class="tool-desc">Game sederhana buat santai</div>
+        </a>
+        <!-- 6 -->
+        <a href="https://z-vault-file.netlify.app/" class="tool-card" target="_blank">
+            <div class="tool-icon">📁</div>
+            <div class="tool-name">Z-Vault File</div>
+            <div class="tool-desc">Simpan file & dokumen</div>
+        </a>
+        <!-- 7 -->
+        <a href="https://kalkulator-usia.netlify.app/" class="tool-card" target="_blank">
+            <div class="tool-icon">📅</div>
+            <div class="tool-name">Age Calculator</div>
+            <div class="tool-desc">Hitung umur dari tanggal lahir</div>
+        </a>
+        <!-- 8 -->
+        <a href="https://unit-converter-suhu.netlify.app/" class="tool-card" target="_blank">
+            <div class="tool-icon">📏</div>
+            <div class="tool-name">Unit Converter</div>
+            <div class="tool-desc">Konversi panjang, berat, suhu, waktu</div>
+        </a>
+        <!-- 9 -->
+        <a href="https://z-kalkulator.netlify.app/" class="tool-card" target="_blank">
+            <div class="tool-icon">🧮</div>
+            <div class="tool-name">Kalkulator</div>
+            <div class="tool-desc">Kalkulator standar</div>
+        </a>
+        <!-- 10 -->
+        <a href="https://z-jam-dunia.netlify.app/" class="tool-card" target="_blank">
+            <div class="tool-icon">🌍</div>
+            <div class="tool-name">World Clock</div>
+            <div class="tool-desc">Jam dunia 16 kota</div>
+        </a>
+        <!-- 11 -->
+        <a href="https://z-mata-uang.netlify.app/" class="tool-card" target="_blank">
+            <div class="tool-icon">💱</div>
+            <div class="tool-name">Currency Converter</div>
+            <div class="tool-desc">Konversi mata uang real-time</div>
+        </a>
+        <!-- 12 -->
+        <a href="https://latihan-kecepatan.netlify.app/" class="tool-card" target="_blank">
+            <div class="tool-icon">⌨️</div>
+            <div class="tool-name">Typing Speed Test</div>
+            <div class="tool-desc">Test kecepatan ngetik (WPM)</div>
+        </a>
+        <!-- 13 -->
+        <a href="https://z-timer-menit.netlify.app/" class="tool-card" target="_blank">
+            <div class="tool-icon">⏰</div>
+            <div class="tool-name">Countdown Timer</div>
+            <div class="tool-desc">Timer mundur untuk event</div>
+        </a>
+        <!-- 14 -->
+        <a href="https://soal-sd-smp-sma-pondok.netlify.app/" class="tool-card" target="_blank">
+            <div class="tool-icon">📚</div>
+            <div class="tool-name">Soal Lengkap</div>
+            <div class="tool-desc">SD, SMP, SMA, Pondok</div>
+        </a>
+    </div>
+
+    <footer>
+        🛠️ 14 tools gratis | Data tersimpan di browser lo sendiri
+    </footer>
+</div>
+</body>
+</html>
